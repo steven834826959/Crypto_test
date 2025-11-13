@@ -31,6 +31,7 @@
 		52D87FE62EC5FFF900F9F382 /* CryptoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FE52EC5FFF900F9F382 /* CryptoDetailView.swift */; };
 		52D87FE92EC604A700F9F382 /* ListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FE82EC604A700F9F382 /* ListViewModel.swift */; };
 		52D87FEB2EC6053300F9F382 /* SettingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */; };
+		52D87FED2EC609D800F9F382 /* OnceTaskModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FEC2EC609CB00F9F382 /* OnceTaskModifier.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -68,6 +69,7 @@
 		52D87FE52EC5FFF900F9F382 /* CryptoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoDetailView.swift; sourceTree = "<group>"; };
 		52D87FE82EC604A700F9F382 /* ListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModel.swift; sourceTree = "<group>"; };
 		52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingViewModel.swift; sourceTree = "<group>"; };
+		52D87FEC2EC609CB00F9F382 /* OnceTaskModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnceTaskModifier.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -188,6 +190,7 @@
 		4B9CB9592CEB26EA00279940 /* Utilities */ = {
 			isa = PBXGroup;
 			children = (
+				52D87FEC2EC609CB00F9F382 /* OnceTaskModifier.swift */,
 				4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */,
 			);
 			path = Utilities;
@@ -333,6 +336,7 @@
 				4B1F48FC2CEDD3F200B7119E /* SwiftUIListViewController.swift in Sources */,
 				1F96700C2C91A7E1004DB8FD /* SceneDelegate.swift in Sources */,
 				52D87FE62EC5FFF900F9F382 /* CryptoDetailView.swift in Sources */,
+				52D87FED2EC609D800F9F382 /* OnceTaskModifier.swift in Sources */,
 				1F96701E2C91A806004DB8FD /* Model.swift in Sources */,
 				1F9670392C931DC1004DB8FD /* USDPriceUseCase.swift in Sources */,
 				1F96703B2C931FD3004DB8FD /* FeatureFlagProvider.swift in Sources */,

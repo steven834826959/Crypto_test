@@ -7,17 +7,40 @@ struct CryptoListView: View {
 
     var body: some View {
         VStack {
-            TextField("Search for a token", text: $viewModel.searchText)
-                .padding(8)
-            List(viewModel.filteredItems) { priceItem in
-                NavigationLink(
-                    destination: CryptoDetailView(priceItem: priceItem)
-                ) {
-                    ItemView(priceItem: priceItem)
+            switch viewModel.viewStatus {
+            case .loaded(let items):
+                // content list
+                VStack {
+                    TextField("Search for a token", text: $viewModel.searchText)
+                        .padding(8)
+                    List(items) { priceItem in
+                        NavigationLink(
+                            destination: CryptoDetailView(priceItem: priceItem)
+                        ) {
+                            ItemView(priceItem: priceItem)
+                        }
+                    }
                 }
+            case .error(let errorString):
+                // show Error view
+                VStack {
+                    Image(systemName: "xmark.octagon.fill").font(.largeTitle)
+                    Text("error: \(errorString)")
+                    Button("Tap to retry") {
+                        // retry action
+                    }
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(Color.white)
+            case .loading:
+                // show loading view
+                ProgressView("Loading...")
+                    .padding(20)
+                    .background(.white, in: RoundedRectangle(cornerRadius: 16))
             }
+            
         }
-        .task {
+        .onlyOnceTask { // make sure when back from detail page, will not request again
             await viewModel.fetchItems()
         }
         .onChange(of: viewModel.featureFlagChanged) { _ in
