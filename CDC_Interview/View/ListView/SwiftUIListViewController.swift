@@ -9,7 +9,7 @@ struct CryptoListView: View {
             VStack {
                 TextField("Search for a token", text: $viewModel.searchText)
                     .padding(8)
-                List(viewModel.displayItems) { priceItem in
+                List(viewModel.filteredItems) { priceItem in
                     ItemView(usdPrice: priceItem)
                 }
             }
@@ -37,8 +37,20 @@ struct ItemView: View {
 
 @MainActor
 class ListViewModel: ObservableObject {
-    @Published var searchText: String = ""
-    @Published var displayItems: [USDPrice.Price] = []
+    @Published var searchText: String = "" {
+        didSet {
+            // filter items
+            filterDatas()
+        }
+    }
+    
+    @Published var filteredItems: [USDPrice.Price] = []
+    @Published var displayItems: [USDPrice.Price] = [] {
+        didSet {
+            // when displayItems set, trans to filterItems
+            filterDatas()
+        }
+    }
 
     private let dependency: Dependency = .shared
     private let useCase: USDPriceUseCase = .shared
@@ -51,6 +63,19 @@ class ListViewModel: ObservableObject {
     func fetchItems() async {
         let items = try? await useCase.fetchItemsAsync()
         displayItems = items ?? []
+    }
+    
+    // MARK: filter datas
+    private func filterDatas() {
+        if searchText.isEmpty {
+            filteredItems = displayItems
+        } else {
+            // filter all searched datas, use lowercase string
+            let searchLowerString = searchText.lowercased()
+            filteredItems = displayItems.filter { item in
+                item.name.lowercased().contains(searchLowerString)
+            }
+        }
     }
 }
 
