@@ -12,17 +12,27 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         
         let window = UIWindow(windowScene: windowScene)
         let tabViewController = UITabBarController.init()
+    
+        let view = UIHostingController(rootView: CryptoListView())
+        let listNavController = UINavigationController(rootViewController: view)
+        listNavController.tabBarItem = UITabBarItem(
+            title: "Price List",
+            image: UIImage(systemName: "bitcoinsign.circle"),
+            tag: 0 // set tag for standard
+        )
         
-        let cryptoListView = CryptoListView()
-        let view = UIHostingController(rootView: cryptoListView)
-        view.title = "Price List"
         
         let setting = SettingViewController(rootView: SettingView(viewModel: .init()))
-        setting.title = "Settings"
+        let settingNavController = UINavigationController(rootViewController: setting)
+        settingNavController.tabBarItem = UITabBarItem(
+            title: "Settings",
+            image: UIImage(systemName: "gearshape"),
+            tag: 0 // set tag for standard
+        )
         
         tabViewController.viewControllers = [
-            UINavigationController(rootViewController: view),
-            UINavigationController(rootViewController: setting)
+            listNavController,
+            settingNavController
         ]
         window.rootViewController = tabViewController
         

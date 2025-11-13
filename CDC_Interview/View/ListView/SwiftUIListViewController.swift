@@ -6,23 +6,26 @@ struct CryptoListView: View {
     @StateObject private var viewModel = ListViewModel()
 
     var body: some View {
-        NavigationView {
-            VStack {
-                TextField("Search for a token", text: $viewModel.searchText)
-                    .padding(8)
-                List(viewModel.filteredItems) { priceItem in
+        VStack {
+            TextField("Search for a token", text: $viewModel.searchText)
+                .padding(8)
+            List(viewModel.filteredItems) { priceItem in
+                NavigationLink(
+                    destination: CryptoDetailView(priceItem: priceItem)
+                ) {
                     ItemView(priceItem: priceItem)
                 }
             }
-            .task {
-                await viewModel.fetchItems()
-            }
+        }
+        .task {
+            await viewModel.fetchItems()
         }
         .onChange(of: viewModel.featureFlagChanged) { _ in
             Task {
                 await viewModel.fetchItems()
             }
         }
+        .navigationTitle("Price List")
     }
 }
 
