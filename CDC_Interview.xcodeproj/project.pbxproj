@@ -29,6 +29,8 @@
 		4B31FB7D2CE5E7A70007EF72 /* fetchFailure.json in Resources */ = {isa = PBXBuildFile; fileRef = 4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */; };
 		4B9CB95B2CEB26F700279940 /* NumberFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */; };
 		52D87FE62EC5FFF900F9F382 /* CryptoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FE52EC5FFF900F9F382 /* CryptoDetailView.swift */; };
+		52D87FE92EC604A700F9F382 /* ListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FE82EC604A700F9F382 /* ListViewModel.swift */; };
+		52D87FEB2EC6053300F9F382 /* SettingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -64,6 +66,8 @@
 		4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fetchFailure.json; sourceTree = "<group>"; };
 		4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberFormatter.swift; sourceTree = "<group>"; };
 		52D87FE52EC5FFF900F9F382 /* CryptoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoDetailView.swift; sourceTree = "<group>"; };
+		52D87FE82EC604A700F9F382 /* ListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModel.swift; sourceTree = "<group>"; };
+		52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -113,6 +117,7 @@
 			children = (
 				1F9670092C91A7E1004DB8FD /* AppDelegate.swift */,
 				1F96700B2C91A7E1004DB8FD /* SceneDelegate.swift */,
+				52D87FE72EC6049000F9F382 /* ViewModel */,
 				1F96702E2C92C084004DB8FD /* View */,
 				1F9670302C92C097004DB8FD /* Shared */,
 				1F96702F2C92C08F004DB8FD /* Entities */,
@@ -194,6 +199,15 @@
 				52D87FE52EC5FFF900F9F382 /* CryptoDetailView.swift */,
 			);
 			path = DetailView;
+			sourceTree = "<group>";
+		};
+		52D87FE72EC6049000F9F382 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */,
+				52D87FE82EC604A700F9F382 /* ListViewModel.swift */,
+			);
+			path = ViewModel;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -313,6 +327,8 @@
 			files = (
 				1F9670332C92C0C3004DB8FD /* AllPriceUseCase.swift in Sources */,
 				4B9CB95B2CEB26F700279940 /* NumberFormatter.swift in Sources */,
+				52D87FE92EC604A700F9F382 /* ListViewModel.swift in Sources */,
+				52D87FEB2EC6053300F9F382 /* SettingViewModel.swift in Sources */,
 				1F96700A2C91A7E1004DB8FD /* AppDelegate.swift in Sources */,
 				4B1F48FC2CEDD3F200B7119E /* SwiftUIListViewController.swift in Sources */,
 				1F96700C2C91A7E1004DB8FD /* SceneDelegate.swift in Sources */,
