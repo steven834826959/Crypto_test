@@ -23,7 +23,6 @@
 		1F9670392C931DC1004DB8FD /* USDPriceUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9670382C931DC0004DB8FD /* USDPriceUseCase.swift */; };
 		1F96703B2C931FD3004DB8FD /* FeatureFlagProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F96703A2C931FD3004DB8FD /* FeatureFlagProvider.swift */; };
 		1F96703C2C932731004DB8FD /* allPrices.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F9670372C931B8A004DB8FD /* allPrices.json */; };
-		1FBEC5A32C940DE300732A9C /* CDC_InterviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FBEC5A22C940DE300732A9C /* CDC_InterviewTests.swift */; };
 		1FBEC5AA2C940E4400732A9C /* RxTest in Frameworks */ = {isa = PBXBuildFile; productRef = 1FBEC5A92C940E4400732A9C /* RxTest */; };
 		4B1F48FC2CEDD3F200B7119E /* SwiftUIListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B1F48FB2CEDD3EC00B7119E /* SwiftUIListViewController.swift */; };
 		4B31FB7D2CE5E7A70007EF72 /* fetchFailure.json in Resources */ = {isa = PBXBuildFile; fileRef = 4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */; };
@@ -32,6 +31,10 @@
 		52D87FE92EC604A700F9F382 /* ListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FE82EC604A700F9F382 /* ListViewModel.swift */; };
 		52D87FEB2EC6053300F9F382 /* SettingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */; };
 		52D87FED2EC609D800F9F382 /* OnceTaskModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FEC2EC609CB00F9F382 /* OnceTaskModifier.swift */; };
+		52D87FEF2EC6184B00F9F382 /* CDC_InterviewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FEE2EC6184B00F9F382 /* CDC_InterviewTests.swift */; };
+		52D87FF72EC622F300F9F382 /* AllPriceUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FF62EC622F300F9F382 /* AllPriceUseCaseTests.swift */; };
+		52D87FF92EC6240600F9F382 /* UsdPriceUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FF82EC6240600F9F382 /* UsdPriceUseCaseTests.swift */; };
+		52D87FFC2EC629B100F9F382 /* ListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FFB2EC629B100F9F382 /* ListViewModelTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -62,7 +65,6 @@
 		1F9670382C931DC0004DB8FD /* USDPriceUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USDPriceUseCase.swift; sourceTree = "<group>"; };
 		1F96703A2C931FD3004DB8FD /* FeatureFlagProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureFlagProvider.swift; sourceTree = "<group>"; };
 		1FBEC5A02C940DE300732A9C /* CDC_InterviewTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CDC_InterviewTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		1FBEC5A22C940DE300732A9C /* CDC_InterviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDC_InterviewTests.swift; sourceTree = "<group>"; };
 		4B1F48FB2CEDD3EC00B7119E /* SwiftUIListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUIListViewController.swift; sourceTree = "<group>"; };
 		4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fetchFailure.json; sourceTree = "<group>"; };
 		4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberFormatter.swift; sourceTree = "<group>"; };
@@ -70,6 +72,10 @@
 		52D87FE82EC604A700F9F382 /* ListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModel.swift; sourceTree = "<group>"; };
 		52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingViewModel.swift; sourceTree = "<group>"; };
 		52D87FEC2EC609CB00F9F382 /* OnceTaskModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnceTaskModifier.swift; sourceTree = "<group>"; };
+		52D87FEE2EC6184B00F9F382 /* CDC_InterviewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CDC_InterviewTests.swift; sourceTree = "<group>"; };
+		52D87FF62EC622F300F9F382 /* AllPriceUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllPriceUseCaseTests.swift; sourceTree = "<group>"; };
+		52D87FF82EC6240600F9F382 /* UsdPriceUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsdPriceUseCaseTests.swift; sourceTree = "<group>"; };
+		52D87FFB2EC629B100F9F382 /* ListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModelTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -182,7 +188,9 @@
 		1FBEC5A12C940DE300732A9C /* CDC_InterviewTests */ = {
 			isa = PBXGroup;
 			children = (
-				1FBEC5A22C940DE300732A9C /* CDC_InterviewTests.swift */,
+				52D87FFA2EC6299700F9F382 /* ViewModel */,
+				52D87FF02EC6189500F9F382 /* UseCaseTests */,
+				52D87FEE2EC6184B00F9F382 /* CDC_InterviewTests.swift */,
 			);
 			path = CDC_InterviewTests;
 			sourceTree = "<group>";
@@ -209,6 +217,23 @@
 			children = (
 				52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */,
 				52D87FE82EC604A700F9F382 /* ListViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		52D87FF02EC6189500F9F382 /* UseCaseTests */ = {
+			isa = PBXGroup;
+			children = (
+				52D87FF62EC622F300F9F382 /* AllPriceUseCaseTests.swift */,
+				52D87FF82EC6240600F9F382 /* UsdPriceUseCaseTests.swift */,
+			);
+			path = UseCaseTests;
+			sourceTree = "<group>";
+		};
+		52D87FFA2EC6299700F9F382 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				52D87FFB2EC629B100F9F382 /* ListViewModelTests.swift */,
 			);
 			path = ViewModel;
 			sourceTree = "<group>";
@@ -349,7 +374,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1FBEC5A32C940DE300732A9C /* CDC_InterviewTests.swift in Sources */,
+				52D87FF92EC6240600F9F382 /* UsdPriceUseCaseTests.swift in Sources */,
+				52D87FEF2EC6184B00F9F382 /* CDC_InterviewTests.swift in Sources */,
+				52D87FFC2EC629B100F9F382 /* ListViewModelTests.swift in Sources */,
+				52D87FF72EC622F300F9F382 /* AllPriceUseCaseTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

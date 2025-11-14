@@ -26,18 +26,38 @@ class ListViewModel: ObservableObject {
     @Published private(set) var featureFlagChanged: Bool = false
     @Published private(set) var viewStatus: ListViewStatus = .loading
     
-    private let dependency: Dependency = .shared
-    private let usdUseCase: USDPriceUseCase = .shared
-    private let allPriceUseCase: AllPriceUseCase = .shared
+    private let usdUseCase: USDPriceUseCase
+    private let allPriceUseCase: AllPriceUseCase
     private let featureFlagProvider: FeatureFlagProvider
     private var disposeBag = DisposeBag()
     private var displayItems: [CryptoPriceModel] = []
 
-    init() {
-        self.featureFlagProvider = dependency.resolve(FeatureFlagProvider.self)!
-        
+    /**
+     Add a dependency injection entry point to ListViewModel.
+     By default, it still falls back to shared or container registration, but for testing,
+     you can directly pass in a mock instance without rewriting the global singleton.
+     */
+    init(
+        usdUseCase: USDPriceUseCase = .shared,
+        allPriceUseCase: AllPriceUseCase = .shared,
+        featureFlagProvider: FeatureFlagProvider? = nil,
+        dependency: Dependency = .shared
+    ) {
+        self.usdUseCase = usdUseCase
+        self.allPriceUseCase = allPriceUseCase
+
+        if let featureFlagProvider {
+            self.featureFlagProvider = featureFlagProvider
+        } else if let resolved: FeatureFlagProvider = dependency.resolve(FeatureFlagProvider.self) {
+            self.featureFlagProvider = resolved
+        } else {
+            let provider = FeatureFlagProvider()
+            dependency.register(FeatureFlagProvider.self) { _ in provider }
+            self.featureFlagProvider = provider
+        }
+
         // observed on feature flag changed
-        featureFlagProvider.observeFlagValue(flag: .supportEUR)
+        self.featureFlagProvider.observeFlagValue(flag: .supportEUR)
             .skip(1) // Skip initial value
             .observe(on: MainScheduler.instance) // keep this in main thread
             .subscribe(onNext: { [weak self] _ in
@@ -50,7 +70,7 @@ class ListViewModel: ObservableObject {
     // don't need to add MainActor on top of class
     @MainActor
     func fetchItems() async {
-        let featureFlag: Bool = Dependency.shared.resolve(FeatureFlagProvider.self)!.getValue(flag: .supportEUR)
+        let featureFlag = featureFlagProvider.getValue(flag: .supportEUR)
         // startLoading
         viewStatus = .loading
         
@@ -67,8 +87,8 @@ class ListViewModel: ObservableObject {
 
             viewStatus = .loaded(displayItems)
             
-        } catch (let error) {
-            viewStatus = .error(error.localizedDescription)
+        } catch {
+            viewStatus = .error("network error")
         }
     }
     
