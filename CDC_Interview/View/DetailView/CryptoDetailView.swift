@@ -20,10 +20,16 @@ struct CryptoDetailView: View {
                     .padding(.top, 24)
 
                 VStack(spacing: 16) {
-                    priceRow(title: "USD", value: formatter.format(value: priceItem.usd))
+                    priceRow(
+                        title: LocalizedString.Price.usd,
+                        value: formatter.format(value: priceItem.usd)
+                    )
 
                     if let eur = priceItem.eur {
-                        priceRow(title: "EUR", value: formatter.format(value: eur))
+                        priceRow(
+                            title: LocalizedString.Price.eur,
+                            value: formatter.format(value: eur)
+                        )
                     }
                 }
                 .padding()
@@ -41,7 +47,7 @@ struct CryptoDetailView: View {
     // single row view
     private func priceRow(title: String, value: String) -> some View {
         HStack {
-            Text("\(title):")
+            Text(LocalizedString.Detail.priceLabel(title))
                 .font(.headline)
             Spacer()
             Text(value)

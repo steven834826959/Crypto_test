@@ -35,6 +35,8 @@
 		52D87FF72EC622F300F9F382 /* AllPriceUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FF62EC622F300F9F382 /* AllPriceUseCaseTests.swift */; };
 		52D87FF92EC6240600F9F382 /* UsdPriceUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FF82EC6240600F9F382 /* UsdPriceUseCaseTests.swift */; };
 		52D87FFC2EC629B100F9F382 /* ListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D87FFB2EC629B100F9F382 /* ListViewModelTests.swift */; };
+		52D880012EC6BDA000F9F382 /* LocalizedString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D880002EC6BDA000F9F382 /* LocalizedString.swift */; };
+		52D880032EC6BE4100F9F382 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 52D880022EC6BE4100F9F382 /* Localizable.strings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -68,6 +70,7 @@
 		4B1F48FB2CEDD3EC00B7119E /* SwiftUIListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftUIListViewController.swift; sourceTree = "<group>"; };
 		4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fetchFailure.json; sourceTree = "<group>"; };
 		4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberFormatter.swift; sourceTree = "<group>"; };
+		52D880022EC6BE4100F9F382 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = "en.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		52D87FE52EC5FFF900F9F382 /* CryptoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoDetailView.swift; sourceTree = "<group>"; };
 		52D87FE82EC604A700F9F382 /* ListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModel.swift; sourceTree = "<group>"; };
 		52D87FEA2EC6052D00F9F382 /* SettingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingViewModel.swift; sourceTree = "<group>"; };
@@ -76,6 +79,7 @@
 		52D87FF62EC622F300F9F382 /* AllPriceUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllPriceUseCaseTests.swift; sourceTree = "<group>"; };
 		52D87FF82EC6240600F9F382 /* UsdPriceUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsdPriceUseCaseTests.swift; sourceTree = "<group>"; };
 		52D87FFB2EC629B100F9F382 /* ListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewModelTests.swift; sourceTree = "<group>"; };
+		52D880002EC6BDA000F9F382 /* LocalizedString.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizedString.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -133,6 +137,7 @@
 				1F96700F2C91A7E1004DB8FD /* Main.storyboard */,
 				1F9670122C91A7E3004DB8FD /* Assets.xcassets */,
 				1F9670142C91A7E3004DB8FD /* LaunchScreen.storyboard */,
+				52D880022EC6BE4100F9F382 /* Localizable.strings */,
 				1F9670272C91A919004DB8FD /* usdPrices.json */,
 				1F9670372C931B8A004DB8FD /* allPrices.json */,
 				4B31FB7C2CE5E79A0007EF72 /* fetchFailure.json */,
@@ -200,6 +205,7 @@
 			children = (
 				52D87FEC2EC609CB00F9F382 /* OnceTaskModifier.swift */,
 				4B9CB95A2CEB26F300279940 /* NumberFormatter.swift */,
+				52D880002EC6BDA000F9F382 /* LocalizedString.swift */,
 			);
 			path = Utilities;
 			sourceTree = "<group>";
@@ -336,6 +342,7 @@
 				4B31FB7D2CE5E7A70007EF72 /* fetchFailure.json in Resources */,
 				1F9670162C91A7E3004DB8FD /* Base in Resources */,
 				1F9670112C91A7E1004DB8FD /* Base in Resources */,
+				52D880032EC6BE4100F9F382 /* Localizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -367,6 +374,7 @@
 				1F96703B2C931FD3004DB8FD /* FeatureFlagProvider.swift in Sources */,
 				1F9670352C92C966004DB8FD /* SettingViewController.swift in Sources */,
 				1F96702D2C92C073004DB8FD /* Dependency.swift in Sources */,
+				52D880012EC6BDA000F9F382 /* LocalizedString.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

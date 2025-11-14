@@ -16,7 +16,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let view = UIHostingController(rootView: CryptoListView())
         let listNavController = UINavigationController(rootViewController: view)
         listNavController.tabBarItem = UITabBarItem(
-            title: "Price List",
+            title: LocalizedString.NavTitle.priceList,
             image: UIImage(systemName: "bitcoinsign.circle"),
             tag: 0 // set tag for standard
         )
@@ -25,7 +25,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         let setting = SettingViewController(rootView: SettingView(viewModel: .init()))
         let settingNavController = UINavigationController(rootViewController: setting)
         settingNavController.tabBarItem = UITabBarItem(
-            title: "Settings",
+            title: LocalizedString.NavTitle.settings,
             image: UIImage(systemName: "gearshape"),
             tag: 0 // set tag for standard
         )

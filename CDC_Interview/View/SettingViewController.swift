@@ -11,11 +11,11 @@ struct SettingView: View {
     @StateObject var viewModel: SettingViewModel = .init()
     var body: some View {
         VStack {
-            Toggle("Support EUR", isOn: $viewModel.supportEUR)
+            Toggle(LocalizedString.Settings.supportEUR, isOn: $viewModel.supportEUR)
                 .padding()
             Spacer()
         }
-        .navigationTitle("Settings")
+        .navigationTitle(LocalizedString.NavTitle.settings)
     }
 }
 

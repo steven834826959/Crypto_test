@@ -1,0 +1,20 @@
+// MARK: Cryptocurrency Price
+"price.usd" = "USD";
+"price.eur" = "EUR";
+
+// MARK: Navigation Title
+"navtitle.price_list" = "Price List";
+"navtitle.settings" = "Settings";
+
+// MARK: List View
+"list.search_placeholder" = "Search for a token";
+"list.error_message" = "error: %@";
+"loading" = "Loading...";
+"retry" = "Tap to retry";
+
+// MARK: Settings
+"settings.support_eur" = "Support EUR";
+
+// MARK: Detail View
+"detail.price_label" = "%@:";
+

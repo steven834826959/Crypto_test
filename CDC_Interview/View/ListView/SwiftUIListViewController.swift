@@ -11,7 +11,7 @@ struct CryptoListView: View {
             case .loaded(let items):
                 // content list
                 VStack {
-                    TextField("Search for a token", text: $viewModel.searchText)
+                    TextField(LocalizedString.List.searchPlaceholder, text: $viewModel.searchText)
                         .padding(16)
                     List(items) { priceItem in
                         NavigationLink(
@@ -25,8 +25,8 @@ struct CryptoListView: View {
                 // show Error view
                 VStack {
                     Image(systemName: "xmark.octagon.fill").font(.largeTitle)
-                    Text("error: \(errorString)")
-                    Button("Tap to retry") {
+                    Text(LocalizedString.List.errorMessage(errorString))
+                    Button(LocalizedString.List.retry) {
                         // retry action
                         Task {
                             await viewModel.fetchItems()
@@ -37,7 +37,7 @@ struct CryptoListView: View {
                 .background(Color.white)
             case .loading:
                 // show loading view
-                ProgressView("Loading...")
+                ProgressView(LocalizedString.List.loading)
                     .padding(20)
                     .background(.thinMaterial, in: RoundedRectangle(cornerRadius: 16))
             }
@@ -51,7 +51,7 @@ struct CryptoListView: View {
                 await viewModel.fetchItems()
             }
         }
-        .navigationTitle("Price List")
+        .navigationTitle(LocalizedString.NavTitle.priceList)
     }
 }
 
@@ -64,12 +64,12 @@ struct ItemView: View {
             Text(priceItem.name)
                 .font(.headline)
             VStack(alignment: .leading) {
-                Text("USD: \(formatter.format(value: priceItem.usd))")
+                Text("\(LocalizedString.Price.usd): \(formatter.format(value: priceItem.usd))")
                     .font(.subheadline)
                     .foregroundColor(.secondary)
                 // if feature flag is on, show EUR value
                 if let eur = priceItem.eur {
-                    Text("EUR: \(formatter.format(value: eur))")
+                    Text("\(LocalizedString.Price.eur): \(formatter.format(value: eur))")
                         .font(.subheadline)
                         .foregroundColor(.secondary)
                 }
