@@ -13,6 +13,8 @@ struct SettingView: View {
         VStack {
             Toggle(LocalizedString.Settings.supportEUR, isOn: $viewModel.supportEUR)
                 .padding()
+                .accessibilityLabel(LocalizedString.Settings.supportEUR)
+                .accessibilityHint("Tap to toggle EUR price display")
             Spacer()
         }
         .navigationTitle(LocalizedString.NavTitle.settings)

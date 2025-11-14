@@ -18,6 +18,7 @@ struct CryptoDetailView: View {
                     .font(.largeTitle)
                     .fontWeight(.bold)
                     .padding(.top, 24)
+                    .accessibilityAddTraits(.isHeader) // make this as header title
 
                 VStack(spacing: 16) {
                     priceRow(
@@ -55,5 +56,7 @@ struct CryptoDetailView: View {
                 .foregroundColor(.primary)
         }
         .padding(.vertical, 4)
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("\(title) price: \(value)")
     }
 }
