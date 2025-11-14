@@ -12,7 +12,7 @@ struct CryptoListView: View {
                 // content list
                 VStack {
                     TextField("Search for a token", text: $viewModel.searchText)
-                        .padding(8)
+                        .padding(16)
                     List(items) { priceItem in
                         NavigationLink(
                             destination: CryptoDetailView(priceItem: priceItem)
@@ -28,6 +28,9 @@ struct CryptoListView: View {
                     Text("error: \(errorString)")
                     Button("Tap to retry") {
                         // retry action
+                        Task {
+                            await viewModel.fetchItems()
+                        }
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -36,7 +39,7 @@ struct CryptoListView: View {
                 // show loading view
                 ProgressView("Loading...")
                     .padding(20)
-                    .background(.white, in: RoundedRectangle(cornerRadius: 16))
+                    .background(.thinMaterial, in: RoundedRectangle(cornerRadius: 16))
             }
             
         }

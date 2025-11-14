@@ -13,8 +13,9 @@ struct SettingView: View {
         VStack {
             Toggle("Support EUR", isOn: $viewModel.supportEUR)
                 .padding()
+            Spacer()
         }
-        .navigationTitle("Price List")
+        .navigationTitle("Settings")
     }
 }
 
